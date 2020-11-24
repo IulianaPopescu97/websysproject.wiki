@@ -21,3 +21,10 @@
 ## Week 10
 * Start playing with the technologies we will use 
 * To be continued :)) ...
+
+
+### Tags
+🏷️ web
+🏷️ websysdev
+🏷️ infoiasi
+🏷️ project
