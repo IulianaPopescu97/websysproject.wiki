@@ -25,10 +25,10 @@
 * Analysis of how to use Firebase to store data in our application (user login data, profile picture, theme preferences)
 * Create the main structure of the web page
 ## Week 11
-* Create user authentication functionality (register / sign in / log out)
+* Create user authentication functionality (register / sign in / log out / send confirmation mail)
 * Add a video as a background to the sign-in page of the application
 * Create the notification system for user authentication
-* Create the user profile page
+* Create the user profile page 
 * Use IPinfo API to provide the user with information about ip address, host name, internet provider
 ## Week 12
 * Create Google authentication functionality
