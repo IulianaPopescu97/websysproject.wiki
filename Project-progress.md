@@ -43,7 +43,7 @@
 * Implement a '2Players' variant for the game
 * Create the start functionality of a new game
 ## Week 14
-* Implement three more variants to play, namely '1Player easy', '1Player Medium' and '1Player Expert'
+* Implement four more variants to play, namely '1Player easy', '1Player Medium', '1Player Expert', 'AI moves first'
 * Create reset game functionality
 * Implement AI for the game
 * Implement a scoring system through which the user can see the results obtained over time
